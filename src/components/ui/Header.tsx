@@ -164,7 +164,7 @@ export const Header = () => {
           className="flex items-center p-2"
         >
           <img
-            src="https://cybersoft.edu.vn/wp-content/uploads/2022/10/cyberlogo-white.png"
+            src="https://icon2.cleanpng.com/20181201/cqw/kisspng-cgv-buena-park-8-cj-cgv-cj-group-cinema-channel-cg-1713916017598.webp"
             alt="logo"
             style={{ width: 110 }}
           />
