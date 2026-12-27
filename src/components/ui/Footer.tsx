@@ -6,7 +6,7 @@ export const Footer = () => {
   return (
     <div className="p-[60px] grid grid-cols-2 bg-black text-dark text-center">
       <img
-        src="https://cybersoft.edu.vn/wp-content/uploads/2022/10/cyberlogo-white.png"
+        src="https://icon2.cleanpng.com/20181201/cqw/kisspng-cgv-buena-park-8-cj-cgv-cj-group-cinema-channel-cg-1713916017598.webp"
         alt="logo"
       />
       <div>
